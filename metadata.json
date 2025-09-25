@@ -1,0 +1,8 @@
+{
+  "name": "Omni-Tool: The 100+ AI Powered Suite",
+  "description": "A next-generation multipurpose web application that combines over 100 professional-grade daily life tools in a single platform. Featuring a dynamic, customizable 3D Neon Futuristic UI, it integrates a powerful AI assistant powered by Gemini for smart tool suggestions and enhanced functionality. From calculators and converters to AI-driven translators and document scanners, Omni-Tool is designed to be a globally useful, all-in-one solution.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
